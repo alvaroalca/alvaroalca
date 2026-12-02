@@ -98,6 +98,12 @@
       "enlace": "https://alvaroalcaraz.com/juguete/"
     },
     {
+      "titulo": "Galería 10 m",
+      "texto": "Tiro de pistola de aire a 10 m, jugable en el navegador.",
+      "repo": "galeria-10m",
+      "enlace": "https://alvaroalcaraz.com/galeria/"
+    },
+    {
       "titulo": "Cuadrante",
       "texto": "Turnos que cumplen el convenio, cada regla con su cita.",
       "repo": "cuadrante",
